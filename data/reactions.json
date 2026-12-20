@@ -4046,5 +4046,405 @@
 "x:2128590329620439146": {
 "host": null,
 "depth": "reaction"
+},
+"x:2134488536237961657": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134557560602599750": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134527066657992862": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134649704587603996": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134634930059763804": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134188020114833680": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134290561989259281": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134295186049990940": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134295190235951108": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134433586665361697": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134414848125800571": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134141352564969675": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134146410412937432": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134146178258489708": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134395213091361209": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134350913808511371": {
+"host": null,
+"depth": "analysis"
+},
+"x:2134176069963927649": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133977987771199878": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133952654485454998": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133719796483248597": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133923013401981046": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133727906291708131": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134060291562561814": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133944381535387959": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133973662667776124": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133738053713993757": {
+"host": null,
+"depth": "reaction"
+},
+"x:2134055284775461103": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133943366438318244": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133964100661129373": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133910165057417377": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133895065680666835": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133738060051612073": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133738061053972633": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133971294458958025": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133910165019844975": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133964671229026316": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133353958206845109": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133397375590838658": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133661211745304881": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133638514881266150": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133713463595737114": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133599358574809354": {
+"host": "arxiv:2609.26781",
+"depth": "analysis"
+},
+"x:2133380337610723724": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133638812626760083": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133620238357086270": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133660202369200574": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133595684699832690": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133591886199673031": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133607908629774652": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133419839721017721": {
+"host": "url:6d403bbe9379",
+"depth": "analysis"
+},
+"x:2133419846272536926": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133419849275601237": {
+"host": "url:6d403bbe9379",
+"depth": "reaction"
+},
+"x:2133450149762564215": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133228013462671564": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133238732358860810": {
+"host": "arxiv:2602.01011",
+"depth": "analysis"
+},
+"x:2133232278759493911": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133249369159967088": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133260772281352227": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133248476440117552": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133082683316351376": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133306206643229169": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133306219872043348": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133230836199661792": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133248437827063939": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133245824905998555": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133221135240036761": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133260266645409944": {
+"host": "x:2060054180379689074",
+"depth": "analysis"
+},
+"x:2133260271120769180": {
+"host": "x:2060054180379689074",
+"depth": "reaction"
+},
+"x:2133339725570171220": {
+"host": null,
+"depth": "analysis"
+},
+"x:2133006158218801486": {
+"host": null,
+"depth": "reaction"
+},
+"x:2133014886338986040": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132878363006210118": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132907661876142081": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132951175821672603": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132848305340100988": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132822144195105222": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132829875010458029": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132972202022601148": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132903430691676446": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132716596703768806": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132570020790296922": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132561161283620900": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132549608811421988": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132521043000709311": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132479643408322990": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132359897559765385": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132360923926950163": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132585898088730924": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132623575286722746": {
+"host": null,
+"depth": "analysis"
+},
+"x:2132189259830583620": {
+"host": null,
+"depth": "reaction"
+},
+"x:2132183230707286183": {
+"host": null,
+"depth": "reaction"
+},
+"x:2131881409572716756": {
+"host": null,
+"depth": "analysis"
+},
+"x:2131841774012477949": {
+"host": null,
+"depth": "reaction"
+},
+"x:2131244131460813191": {
+"host": null,
+"depth": "analysis"
+},
+"x:2131012656551407722": {
+"host": null,
+"depth": "reaction"
+},
+"x:2131003796348391912": {
+"host": null,
+"depth": "reaction"
+},
+"x:2130921299858067953": {
+"host": null,
+"depth": "reaction"
+},
+"x:2131047002397946023": {
+"host": null,
+"depth": "reaction"
+},
+"x:2131052763530535259": {
+"host": null,
+"depth": "reaction"
+},
+"x:2131145788873232543": {
+"host": null,
+"depth": "reaction"
 }
 }
